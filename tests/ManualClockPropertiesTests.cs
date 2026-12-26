@@ -4,7 +4,7 @@ using FsCheck.Xunit;
 namespace Trysac.VirtualActorsLite.Tests;
 
 /// <summary>Property tests for ManualClock monotonicity.</summary>
-public class TextPropertiesTests
+public class ManualClockPropertiesTests
 {
     [Property]
     public bool ManualClockAdvancesMonotonically(PositiveInt seconds)

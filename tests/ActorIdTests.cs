@@ -3,7 +3,7 @@ using Xunit;
 namespace Trysac.VirtualActorsLite.Tests;
 
 /// <summary>Tests verifying ActorId and ActorException basics.</summary>
-public class TextTests
+public class ActorIdTests
 {
     [Theory]
     [InlineData("k1")]

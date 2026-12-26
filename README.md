@@ -4,7 +4,12 @@ This library implements a lightweight, in-process virtual actor model designed f
 
 ## Installation
 
-Add the NuGet package `Trysac.VirtualActorsLite` to your project.
+The package is not on NuGet yet. Reference the project from the source (.NET 10 or newer):
+
+```bash
+git clone https://github.com/Trysac/u932-virtual-actors-lite
+dotnet add <your-project>.csproj reference u932-virtual-actors-lite/src/Library.csproj
+```
 
 ## Usage Example
 
